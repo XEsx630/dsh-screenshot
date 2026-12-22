@@ -136,4 +136,4 @@ $env:DSH_SCREENSHOT_LIVE=1; node --test test/powershell.test.js
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE)
