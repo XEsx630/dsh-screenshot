@@ -1,6 +1,6 @@
 {
   "name": "dsh-screenshot",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "WeChat-style screenshot for the DeepSeek Harness composer: capture or hide the DSH window, drag a region, and attach the crop as a native draft attachment.",
   "keywords": [
     "deepseek-harness",

@@ -32,7 +32,7 @@ dsh plugin --profile desktop add github:XEsx630/dsh-screenshot
 dsh plugin --profile web add github:XEsx630/dsh-screenshot
 
 # 指定版本
-dsh plugin --profile desktop add "github:XEsx630/dsh-screenshot#v0.2.0"
+dsh plugin --profile desktop add "github:XEsx630/dsh-screenshot#v0.2.1"
 ```
 
 `dsh.bundle` 清单会自动把插件挂进 profile。重启 DSH 并刷新页面。

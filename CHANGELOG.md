@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.1 — 2026-12-22
+
+许可证由 MIT 改为 MITNC-1.0（MIT + NO CLAUDE）：除 Anthropic, PBC 及其关联方外仍按 MIT 条款授权，明确禁止 Anthropic 使用。无功能改动。
+
+- **LICENSE** 替换为 MITNC-1.0（`LicenseRef-MITNC-1.0`），版权行 XEsx630
+- **package.json**：`license` 改为 `SEE LICENSE IN LICENSE`
+- **README**：License 段与固定版本示例更新为 v0.2.1
+
 ## 0.2.0 — 2026-10-20
 
 适配 DSH 0.2（`createDrafts` / `inputActions.addAttachments` / `fileUpload`），把「写路径进草稿」换成 DSH 原生草稿附件。
